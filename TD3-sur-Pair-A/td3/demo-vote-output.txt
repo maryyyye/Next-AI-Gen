@@ -1,0 +1,3 @@
+strict lower bound  (>)  -> 0 cents
+inclusive bound     (>=) -> 100 cents  (independent reference: 100)
+2-of-3 vote: {'consensus': True, 'value': 0, 'votes': 2, 'models': ['groq:openai/gpt-oss-120b', 'openrouter:cohere/north-mini-code:free']} -> wrong consensus (0 vs reference 100)

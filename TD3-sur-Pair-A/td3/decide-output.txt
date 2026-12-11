@@ -1,0 +1,39 @@
+
+== Table of 15:30 (E=50 USD, A=10 USD) ==
+configuration          right/wrong/none      calls/q  errors+abst/q      total/q
+gpt-oss-20b alone          17/2/1 of 20   0.00020221         5.5000     5.500202   (known calls subtotal/q 0.00020221)
+gpt-oss-120b alone         20/0/0 of 20   0.00039738         0.0000     0.000397   (known calls subtotal/q 0.00039738)
+day model alone            18/2/0 of 20          N/A         5.0000          N/A   (known calls subtotal/q 0.00000000)
+TD 2 quorum 2-of-3         17/0/3 of 20          N/A         1.5000          N/A   (known calls subtotal/q 0.00138486)
+day quorum 2-of-3          19/0/1 of 20          N/A         0.5000          N/A   (known calls subtotal/q 0.00059959)
+TD 2 routing rule          20/0/0 of 20   0.00039738         0.0000     0.000397   (known calls subtotal/q 0.00039738)
+
+== Modified case: gpt-oss-120b withdrawn (E=50 USD, A=10 USD) ==
+configuration          right/wrong/none      calls/q  errors+abst/q      total/q
+gpt-oss-20b alone          17/2/1 of 20   0.00020221         5.5000     5.500202   (known calls subtotal/q 0.00020221)
+gpt-oss-120b alone         0/0/20 of 20   0.00000000        10.0000    10.000000   (known calls subtotal/q 0.00000000)
+day model alone            18/2/0 of 20          N/A         5.0000          N/A   (known calls subtotal/q 0.00000000)
+TD 2 quorum 2-of-3         11/0/9 of 20          N/A         4.5000          N/A   (known calls subtotal/q 0.00098748)
+day quorum 2-of-3          16/0/4 of 20          N/A         2.0000          N/A   (known calls subtotal/q 0.00020221)
+TD 2 routing rule          16/0/4 of 20   0.00040032         2.0000     2.000400   (known calls subtotal/q 0.00040032)
+
+== Tipping point 1 (table of 15:30): wrong answers of the routing rule ==
+routing rule total = 0.00039738 + (w/20) x 50;  gpt-oss-20b alone total = 5.500202
+equal when w = (5.500202 - 0.00039738) / 50 x 20 = 2.1999 wrong answers of 20 (frequency 0.1100)
+
+== 95% Wilson intervals (z = 1.96, n = 20) ==
+gpt-oss-20b alone      wrong  2 of 20 -> [0.0279, 0.3010]
+gpt-oss-120b alone     wrong  0 of 20 -> [0.0000, 0.1611]
+day model alone        wrong  2 of 20 -> [0.0279, 0.3010]
+TD 2 quorum 2-of-3     wrong  0 of 20 -> [0.0000, 0.1611]
+day quorum 2-of-3      wrong  0 of 20 -> [0.0000, 0.1611]
+TD 2 routing rule      wrong  0 of 20 -> [0.0000, 0.1611]
+routing rule at the upper bound: 0.00039738 + 0.1611 x 50 = 8.0569 USD per question
+gpt-oss-20b alone at its own upper bound: 0.00020221 + 0.3010 x 50 + 1/20 x 10 = 15.5521
+
+== Modified case: routing rule versus day quorum ==
+routing rule (modified) total = 0.00040032 + 2.0000 = 2.000400
+day quorum known part = 0.00020221 + 2.0000 = 2.000202 + day-model calls (N/A)
+tipping point: the day quorum is cheaper only if one day-model call costs < 0.00019811 USD API-equivalent
+
+withdrawal cost per question (routing rule kept) = 2.000400 - 0.00039738 = 2.000003 USD

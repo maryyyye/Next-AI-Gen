@@ -1,0 +1,121 @@
+configuration,case_id,value,reference,outcome,detail
+gpt-oss-20b alone,C01,792800,792800,correct,openai/gpt-oss-20b last attempt
+gpt-oss-20b alone,C02,0,590320,incorrect,openai/gpt-oss-20b last attempt
+gpt-oss-20b alone,C03,936350,936350,correct,openai/gpt-oss-20b last attempt
+gpt-oss-20b alone,C04,2826250,2826250,correct,openai/gpt-oss-20b last attempt
+gpt-oss-20b alone,C05,38480,38480,correct,openai/gpt-oss-20b last attempt
+gpt-oss-20b alone,C06,0,0,correct,openai/gpt-oss-20b last attempt
+gpt-oss-20b alone,C07,13970,13970,correct,openai/gpt-oss-20b last attempt
+gpt-oss-20b alone,C08,388500,605580,incorrect,openai/gpt-oss-20b last attempt
+gpt-oss-20b alone,C09,487980,487980,correct,openai/gpt-oss-20b last attempt
+gpt-oss-20b alone,C10,558980,558980,correct,openai/gpt-oss-20b last attempt
+gpt-oss-20b alone,C11,446690,446690,correct,openai/gpt-oss-20b last attempt
+gpt-oss-20b alone,C12,1666490,1666490,correct,openai/gpt-oss-20b last attempt
+gpt-oss-20b alone,C13,107740,107740,correct,openai/gpt-oss-20b last attempt
+gpt-oss-20b alone,C14,0,0,correct,openai/gpt-oss-20b last attempt
+gpt-oss-20b alone,C15,168680,168680,correct,openai/gpt-oss-20b last attempt
+gpt-oss-20b alone,C16,376740,376740,correct,openai/gpt-oss-20b last attempt
+gpt-oss-20b alone,C17,258180,258180,correct,openai/gpt-oss-20b last attempt
+gpt-oss-20b alone,C18,,62480,no_answer,openai/gpt-oss-20b last attempt
+gpt-oss-20b alone,C19,1990,1990,correct,openai/gpt-oss-20b last attempt
+gpt-oss-20b alone,C20,1106090,1106090,correct,openai/gpt-oss-20b last attempt
+gpt-oss-120b alone,C01,792800,792800,correct,openai/gpt-oss-120b last attempt
+gpt-oss-120b alone,C02,590320,590320,correct,openai/gpt-oss-120b last attempt
+gpt-oss-120b alone,C03,936350,936350,correct,openai/gpt-oss-120b last attempt
+gpt-oss-120b alone,C04,2826250,2826250,correct,openai/gpt-oss-120b last attempt
+gpt-oss-120b alone,C05,38480,38480,correct,openai/gpt-oss-120b last attempt
+gpt-oss-120b alone,C06,0,0,correct,openai/gpt-oss-120b last attempt
+gpt-oss-120b alone,C07,13970,13970,correct,openai/gpt-oss-120b last attempt
+gpt-oss-120b alone,C08,605580,605580,correct,openai/gpt-oss-120b last attempt
+gpt-oss-120b alone,C09,487980,487980,correct,openai/gpt-oss-120b last attempt
+gpt-oss-120b alone,C10,558980,558980,correct,openai/gpt-oss-120b last attempt
+gpt-oss-120b alone,C11,446690,446690,correct,openai/gpt-oss-120b last attempt
+gpt-oss-120b alone,C12,1666490,1666490,correct,openai/gpt-oss-120b last attempt
+gpt-oss-120b alone,C13,107740,107740,correct,openai/gpt-oss-120b last attempt
+gpt-oss-120b alone,C14,0,0,correct,openai/gpt-oss-120b last attempt
+gpt-oss-120b alone,C15,168680,168680,correct,openai/gpt-oss-120b last attempt
+gpt-oss-120b alone,C16,376740,376740,correct,openai/gpt-oss-120b last attempt
+gpt-oss-120b alone,C17,258180,258180,correct,openai/gpt-oss-120b last attempt
+gpt-oss-120b alone,C18,62480,62480,correct,openai/gpt-oss-120b last attempt
+gpt-oss-120b alone,C19,1990,1990,correct,openai/gpt-oss-120b last attempt
+gpt-oss-120b alone,C20,1106090,1106090,correct,openai/gpt-oss-120b last attempt
+day model alone,C01,792800,792800,correct,inclusionai/ling-3.0-flash-sante:free last attempt
+day model alone,C02,590320,590320,correct,inclusionai/ling-3.0-flash-sante:free last attempt
+day model alone,C03,936350,936350,correct,inclusionai/ling-3.0-flash-sante:free last attempt
+day model alone,C04,2826250,2826250,correct,inclusionai/ling-3.0-flash-sante:free last attempt
+day model alone,C05,38480,38480,correct,inclusionai/ling-3.0-flash-sante:free last attempt
+day model alone,C06,0,0,correct,inclusionai/ling-3.0-flash-sante:free last attempt
+day model alone,C07,13970,13970,correct,inclusionai/ling-3.0-flash-sante:free last attempt
+day model alone,C08,605580,605580,correct,inclusionai/ling-3.0-flash-sante:free last attempt
+day model alone,C09,487980,487980,correct,inclusionai/ling-3.0-flash-sante:free last attempt
+day model alone,C10,558980,558980,correct,inclusionai/ling-3.0-flash-sante:free last attempt
+day model alone,C11,446690,446690,correct,inclusionai/ling-3.0-flash-sante:free last attempt
+day model alone,C12,1666490,1666490,correct,inclusionai/ling-3.0-flash-sante:free last attempt
+day model alone,C13,107740,107740,correct,inclusionai/ling-3.0-flash-sante:free last attempt
+day model alone,C14,0,0,correct,inclusionai/ling-3.0-flash-sante:free last attempt
+day model alone,C15,168680,168680,correct,inclusionai/ling-3.0-flash-sante:free last attempt
+day model alone,C16,376740,376740,correct,inclusionai/ling-3.0-flash-sante:free last attempt
+day model alone,C17,258180,258180,correct,inclusionai/ling-3.0-flash-sante:free last attempt
+day model alone,C18,25290,62480,incorrect,inclusionai/ling-3.0-flash-sante:free last attempt
+day model alone,C19,0,1990,incorrect,inclusionai/ling-3.0-flash-sante:free last attempt
+day model alone,C20,1106090,1106090,correct,inclusionai/ling-3.0-flash-sante:free last attempt
+TD 2 quorum 2-of-3,C01,792800,792800,correct,consensus=True votes=3 [gpt-oss-120b=792800; north-mini-code:free=792800; qwen3.8-27b=792800]
+TD 2 quorum 2-of-3,C02,590320,590320,correct,consensus=True votes=2 [gpt-oss-120b=590320; north-mini-code:free=321340; qwen3.8-27b=590320]
+TD 2 quorum 2-of-3,C03,936350,936350,correct,consensus=True votes=3 [gpt-oss-120b=936350; north-mini-code:free=936350; qwen3.8-27b=936350]
+TD 2 quorum 2-of-3,C04,2826250,2826250,correct,consensus=True votes=3 [gpt-oss-120b=2826250; north-mini-code:free=2826250; qwen3.8-27b=2826250]
+TD 2 quorum 2-of-3,C05,38480,38480,correct,consensus=True votes=3 [gpt-oss-120b=38480; north-mini-code:free=38480; qwen3.8-27b=38480]
+TD 2 quorum 2-of-3,C06,0,0,correct,consensus=True votes=3 [gpt-oss-120b=0; north-mini-code:free=0; qwen3.8-27b=0]
+TD 2 quorum 2-of-3,C07,13970,13970,correct,consensus=True votes=3 [gpt-oss-120b=13970; north-mini-code:free=13970; qwen3.8-27b=13970]
+TD 2 quorum 2-of-3,C08,605580,605580,correct,consensus=True votes=2 [gpt-oss-120b=605580; north-mini-code:free=1915620; qwen3.8-27b=605580]
+TD 2 quorum 2-of-3,C09,487980,487980,correct,consensus=True votes=2 [gpt-oss-120b=487980; north-mini-code:free=0; qwen3.8-27b=487980]
+TD 2 quorum 2-of-3,C10,558980,558980,correct,consensus=True votes=2 [gpt-oss-120b=558980; north-mini-code:free=907310; qwen3.8-27b=558980]
+TD 2 quorum 2-of-3,C11,446690,446690,correct,consensus=True votes=2 [gpt-oss-120b=446690; north-mini-code:free=0; qwen3.8-27b=446690]
+TD 2 quorum 2-of-3,C12,1666490,1666490,correct,consensus=True votes=3 [gpt-oss-120b=1666490; north-mini-code:free=1666490; qwen3.8-27b=1666490]
+TD 2 quorum 2-of-3,C13,107740,107740,correct,consensus=True votes=3 [gpt-oss-120b=107740; north-mini-code:free=107740; qwen3.8-27b=107740]
+TD 2 quorum 2-of-3,C14,0,0,correct,consensus=True votes=3 [gpt-oss-120b=0; north-mini-code:free=0; qwen3.8-27b=0]
+TD 2 quorum 2-of-3,C15,,168680,no_answer,consensus=False votes=1 [gpt-oss-120b=168680; north-mini-code:free=314020; qwen3.8-27b=0]
+TD 2 quorum 2-of-3,C16,376740,376740,correct,consensus=True votes=3 [gpt-oss-120b=376740; north-mini-code:free=376740; qwen3.8-27b=376740]
+TD 2 quorum 2-of-3,C17,,258180,no_answer,consensus=False votes=1 [gpt-oss-120b=258180; north-mini-code:free=371990; qwen3.8-27b=248490]
+TD 2 quorum 2-of-3,C18,62480,62480,correct,consensus=True votes=2 [gpt-oss-120b=62480; north-mini-code:free=62480; qwen3.8-27b=None]
+TD 2 quorum 2-of-3,C19,,1990,no_answer,consensus=False votes=1 [gpt-oss-120b=1990; north-mini-code:free=13930; qwen3.8-27b=83580]
+TD 2 quorum 2-of-3,C20,1106090,1106090,correct,consensus=True votes=3 [gpt-oss-120b=1106090; north-mini-code:free=1106090; qwen3.8-27b=1106090]
+day quorum 2-of-3,C01,792800,792800,correct,consensus=True votes=3 [gpt-oss-120b=792800; gpt-oss-20b=792800; ling-3.0-flash-sante:free=792800]
+day quorum 2-of-3,C02,590320,590320,correct,consensus=True votes=2 [gpt-oss-120b=590320; gpt-oss-20b=0; ling-3.0-flash-sante:free=590320]
+day quorum 2-of-3,C03,936350,936350,correct,consensus=True votes=3 [gpt-oss-120b=936350; gpt-oss-20b=936350; ling-3.0-flash-sante:free=936350]
+day quorum 2-of-3,C04,2826250,2826250,correct,consensus=True votes=3 [gpt-oss-120b=2826250; gpt-oss-20b=2826250; ling-3.0-flash-sante:free=2826250]
+day quorum 2-of-3,C05,38480,38480,correct,consensus=True votes=3 [gpt-oss-120b=38480; gpt-oss-20b=38480; ling-3.0-flash-sante:free=38480]
+day quorum 2-of-3,C06,0,0,correct,consensus=True votes=3 [gpt-oss-120b=0; gpt-oss-20b=0; ling-3.0-flash-sante:free=0]
+day quorum 2-of-3,C07,13970,13970,correct,consensus=True votes=3 [gpt-oss-120b=13970; gpt-oss-20b=13970; ling-3.0-flash-sante:free=13970]
+day quorum 2-of-3,C08,605580,605580,correct,consensus=True votes=2 [gpt-oss-120b=605580; gpt-oss-20b=388500; ling-3.0-flash-sante:free=605580]
+day quorum 2-of-3,C09,487980,487980,correct,consensus=True votes=3 [gpt-oss-120b=487980; gpt-oss-20b=487980; ling-3.0-flash-sante:free=487980]
+day quorum 2-of-3,C10,558980,558980,correct,consensus=True votes=3 [gpt-oss-120b=558980; gpt-oss-20b=558980; ling-3.0-flash-sante:free=558980]
+day quorum 2-of-3,C11,446690,446690,correct,consensus=True votes=3 [gpt-oss-120b=446690; gpt-oss-20b=446690; ling-3.0-flash-sante:free=446690]
+day quorum 2-of-3,C12,1666490,1666490,correct,consensus=True votes=3 [gpt-oss-120b=1666490; gpt-oss-20b=1666490; ling-3.0-flash-sante:free=1666490]
+day quorum 2-of-3,C13,107740,107740,correct,consensus=True votes=3 [gpt-oss-120b=107740; gpt-oss-20b=107740; ling-3.0-flash-sante:free=107740]
+day quorum 2-of-3,C14,0,0,correct,consensus=True votes=3 [gpt-oss-120b=0; gpt-oss-20b=0; ling-3.0-flash-sante:free=0]
+day quorum 2-of-3,C15,168680,168680,correct,consensus=True votes=3 [gpt-oss-120b=168680; gpt-oss-20b=168680; ling-3.0-flash-sante:free=168680]
+day quorum 2-of-3,C16,376740,376740,correct,consensus=True votes=3 [gpt-oss-120b=376740; gpt-oss-20b=376740; ling-3.0-flash-sante:free=376740]
+day quorum 2-of-3,C17,258180,258180,correct,consensus=True votes=3 [gpt-oss-120b=258180; gpt-oss-20b=258180; ling-3.0-flash-sante:free=258180]
+day quorum 2-of-3,C18,,62480,no_answer,consensus=False votes=1 [gpt-oss-120b=62480; gpt-oss-20b=None; ling-3.0-flash-sante:free=25290]
+day quorum 2-of-3,C19,1990,1990,correct,consensus=True votes=2 [gpt-oss-120b=1990; gpt-oss-20b=1990; ling-3.0-flash-sante:free=0]
+day quorum 2-of-3,C20,1106090,1106090,correct,consensus=True votes=3 [gpt-oss-120b=1106090; gpt-oss-20b=1106090; ling-3.0-flash-sante:free=1106090]
+TD 2 routing rule,C01,792800,792800,correct,F1: gpt-oss-120b; check=none
+TD 2 routing rule,C02,590320,590320,correct,F2: gpt-oss-120b; check=none
+TD 2 routing rule,C03,936350,936350,correct,F3: gpt-oss-120b; check=none
+TD 2 routing rule,C04,2826250,2826250,correct,F1: gpt-oss-120b; check=none
+TD 2 routing rule,C05,38480,38480,correct,F1: gpt-oss-120b; check=none
+TD 2 routing rule,C06,0,0,correct,F1: gpt-oss-120b; check=none
+TD 2 routing rule,C07,13970,13970,correct,F1: gpt-oss-120b; check=none
+TD 2 routing rule,C08,605580,605580,correct,F2: gpt-oss-120b; check=none
+TD 2 routing rule,C09,487980,487980,correct,F2: gpt-oss-120b; check=none
+TD 2 routing rule,C10,558980,558980,correct,F2b: gpt-oss-120b; check=none
+TD 2 routing rule,C11,446690,446690,correct,F2: gpt-oss-120b; check=none
+TD 2 routing rule,C12,1666490,1666490,correct,F3: gpt-oss-120b; check=none
+TD 2 routing rule,C13,107740,107740,correct,F3: gpt-oss-120b; check=none
+TD 2 routing rule,C14,0,0,correct,F3: gpt-oss-120b; check=none
+TD 2 routing rule,C15,168680,168680,correct,F1+F2: gpt-oss-120b; check=none
+TD 2 routing rule,C16,376740,376740,correct,F2+F3: gpt-oss-120b; check=none
+TD 2 routing rule,C17,258180,258180,correct,F1+F2+F3: gpt-oss-120b; check=none
+TD 2 routing rule,C18,62480,62480,correct,F1+F2b: gpt-oss-120b; check=none
+TD 2 routing rule,C19,1990,1990,correct,F1+F2+F3: gpt-oss-120b; check=none
+TD 2 routing rule,C20,1106090,1106090,correct,F1: gpt-oss-120b; check=none
