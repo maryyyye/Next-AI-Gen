@@ -39,7 +39,7 @@
 
 - [`td1/`](td1/README.md): TD1 data and code index; the official kit remains in `kit-td1/`.
 - [`td2/`](td2/README.md): work split by pair into [A — quorum](td2/A-quorum/README.md), [B — consensus](td2/B-consensus/README.md), and [C — routing](td2/C-routing/README.md).
-- [`td3/`](td3/README.md): TD3 workspace and expected outputs. Day-specific files should be added here when received.
+- [`td3/`](td3/README.md): TD3 scripts, day files, generated configuration tables, decision, analysis, slides and reviews.
 - [`reports/`](reports/td1.md): session reports for TD1, TD2, and TD3.
 
-Executable TD2 sources stay in `kit-td1/` to preserve the kit's relative data paths. Each pair README points to its source and gives commands runnable from the repository root.
+Executable TD2 sources stay in `kit-td1/` to preserve the kit's relative data paths. TD3 scripts and inputs are in `td3/`; its README gives commands runnable from the repository root.
