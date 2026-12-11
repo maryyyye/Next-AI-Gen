@@ -605,7 +605,7 @@ class Orchestrateur:
         question, as built by `atelier-vote.py`. Each proposal carries `provider`,
         `model_requested`, `value` (integer cents or None) and `verdict`
         (`executed` or `error`). No reference is passed in: the vote decides
-        first, the comparison with your reference comes after.s
+        first, the comparison with your reference comes after.
 
           1. Only executed proposals that carry a value vote. An error or an
              unavailable member stays in n and casts no vote.
@@ -625,7 +625,7 @@ class Orchestrateur:
         on a wrong value.
         """
         n = len(traces_question)
-        if k <= n // 2 or k > n:
+        if not (n // 2 < k <= n):
             raise ValueError("k must be a strict majority: n // 2 < k <= n")
 
         seen = set()
