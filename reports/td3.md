@@ -12,7 +12,7 @@
 | 1 - configuration table | 6 lines with real spend and API-equivalent cost in separate columns, coverage, prices dated 2026-12-02. One call computed by hand: 0.00028225 USD | `td3/configuration-table.csv`, `td3/build_table.py`, `td3/README.md` |
 | 2 - decision | Use case: internal dashboard, E = 50 USD, A = 10 USD. Recommended: TD 2 routing rule, 0.000397 USD per question, 20 of 20 right, with the rule's checks plus a weekly sample | `td3/decision.md`, `td3/slides.md` |
 | 3 - analysis | Tipping point 2.20 wrong of 20; 95% interval [0, 0.161]; the decision is not proven at the upper bound (8.06 USD per question); limits written | `td3/analysis.md`, `td3/decide.py` |
-| 4 - cross-review | Review templates are present; reviewer names, recomputations and findings are still blank and must be completed from the actual reviews | `td3/review-A.md`, `review-B.md`, `review-C.md` |
+| 4 - cross-review | AI-assisted technical recalculations are recorded; human reviewer names and peer confirmations remain pending | `td3/review-A.md`, `review-B.md`, `review-C.md` |
 | 5 - modified case | gpt-oss-120b withdrawn: the routing rule falls back to gpt-oss-20b and qwen3.8-27b and keeps 16 / 0 / 4 of 20. The recommendation does not change. The withdrawal costs 2.000003 USD per question | `td3/modified-case.md`, `td3/modified-case-table.csv` |
 | 6 - evidence | 19 figures of slide 3 linked to files, commands and price lines | `td3/slide3-sources.md` |
 
@@ -47,7 +47,7 @@ The 20 questions are neither independent nor representative. The reference value
 | Alexis Dinanga | | | |
 | Ilyes Khelifi | | | |
 
-AI assistance (Claude) was used to write the scripts and the first drafts of the Markdown files, as the module allows. The prompts are kept in `prompts/td3-assistant-prompts.md`. Every figure was produced by the scripts. The cross-review files are still blank; do not describe the figures as peer-checked until each pair records its recomputation and findings.
+AI assistance (Claude) was used to write the scripts and the first drafts of the Markdown files, as the module allows. The prompts are kept in `prompts/td3-assistant-prompts.md`. Every figure was produced by the scripts. Additional AI-assisted technical recalculations are recorded in the review files; do not describe them as peer-checked until each pair confirms its recomputation and findings.
 
 ## 6. Next steps
 

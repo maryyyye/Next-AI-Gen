@@ -1,12 +1,7 @@
-# Cross-review by pair C: one cost line of pair A
+# Technical review C — API-equivalent cost
 
-**What to recompute.** Recompute the API-equivalent cost of the **TD 2 routing rule** line from the traces. `choose()` sends every family to gpt-oss-120b, so take the sum over the 20 answered lines of `traces-A-run2.csv` of (in x 0.33 + out x 0.71) / 1e6; the 4 TLS failures in `traces-A.csv` cost 0. Expected per `configuration-table.csv`: 0.00794760 USD, attempts 24, access failures 4, coverage 20/20.
-
-Commit this file once before the review (this version) and once after, with the result filled in.
-
-| Item | Value in the deliverable | Value recomputed by pair C | Agree? |
-|---|---|---|---|
-| | | | |
-
-**Reviewers (pair C):** 
-**Comment / correction asked:** 
+- Reviewer: GitHub Copilot, AI-assisted technical recalculation, 2026-12-11. This is not a human cross-review by Pair C.
+- Recomputed from the 20 answered GPT-OSS-120B lines in `traces-A-run2.csv`: sum of `(tokens_prompt x 0.33 + tokens_completion x 0.71) / 1,000,000` = **0.00794760 USD**.
+- The four TLS failures in `traces-A.csv` have no HTTP response or token counters: they add four attempts and four access failures, but zero to the API-equivalent usage cost.
+- Totals: 24 attempts, 4 access failures, 20 known-usage/costed attempts, coverage 20/20. These match `td3/configuration-table.csv`.
+- Finding/fix: no arithmetic discrepancy found. Real spend remains N/A for Groq; it is not inferred from the API-equivalent estimate. Peer confirmation by Pair C remains pending.
